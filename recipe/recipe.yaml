@@ -1,5 +1,5 @@
 context:
-  version: "0.41.3"
+  version: "0.41.4"
 
 package:
   name: eventlet
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/e/eventlet/eventlet-${{ version }}.tar.gz
-  sha256: 66d1883f276e94d040d007e99d7085e6aa5f2738c5b8783d165a137050dc8fb6
+  sha256: 8921bea095741145b8a075e0d1ea3395b9518512926256a41ea0cb60bd57f73b
 
 build:
   number: 0
